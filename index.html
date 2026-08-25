@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TOYLAND - Play More. Smile More.</title>
+    <!-- Google Fonts: Nunito -->
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+
+    <!-- Toast Notification Container -->
+    <div id="toast-container"></div>
+
+    <!-- Navigation Bar -->
+    <header class="header">
+        <div class="top-announcement">
+            <p>🎉 Free shipping on orders over $50! Use code: <strong>SMILE50</strong></p>
+        </div>
+        <nav class="navbar">
+            <div class="nav-container">
+                <a href="#" class="logo">TOYLAND<span>.</span></a>
+
+                <ul class="nav-links">
+                    <li><a href="#" class="active">Home</a></li>
+                    <li><a href="#shop">Shop</a></li>
+                    <li><a href="#categories">Categories</a></li>
+                    <li><a href="#best-sellers">Best Sellers</a></li>
+                    <li><a href="#new-arrivals">New Arrivals</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+
+                <div class="nav-actions">
+                    <div class="search-box">
+                        <input type="text" id="search-input" placeholder="Search toys...">
+                        <button id="search-btn"><i class="fa-solid fa-magnifying-glass"></i></button>
+                    </div>
+                    <a href="#wishlist" class="icon-btn" id="wishlist-toggle-btn" title="Wishlist">
+                        <i class="fa-regular fa-heart"></i>
+                        <span class="badge" id="wishlist-count">0</span>
+                    </a>
+                    <a href="#cart" class="icon-btn" id="cart-toggle-btn" title="Shopping Cart">
+                        <i class="fa-solid fa-bag-shopping"></i>
+                        <span class="badge" id="cart-count">0</span>
+                    </a>
+                    <a href="#account" class="icon-btn" title="Account"><i class="fa-regular fa-user"></i></a>
+                    <div class="hamburger" id="hamburger">
+                        <i class="fa-solid fa-bars"></i>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu" id="mobile-menu">
+        <div class="mobile-menu-header">
+            <a href="#" class="logo">TOYLAND<span>.</span></a>
+            <button id="mobile-close"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <ul class="mobile-nav-links">
+            <li><a href="#" class="mobile-link">Home</a></li>
+            <li><a href="#shop" class="mobile-link">Shop</a></li>
+            <li><a href="#categories" class="mobile-link">Categories</a></li>
+            <li><a href="#best-sellers" class="mobile-link">Best Sellers</a></li>
+            <li><a href="#new-arrivals" class="mobile-link">New Arrivals</a></li>
+            <li><a href="#about" class="mobile-link">About Us</a></li>
+            <li><a href="#contact" class="mobile-link">Contact</a></li>
+        </ul>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1>Find the Perfect Toy for Every Smile!</h1>
+                <p>Discover fun, creative, and educational toys for every age. Spark imagination and lifelong learning.
+                </p>
+                <div class="hero-btns">
+                    <a href="#shop" class="btn btn-primary">Shop Now</a>
+                    <a href="#categories" class="btn btn-secondary">Explore Categories</a>
+                </div>
+                <div class="hero-badges">
+                    <div class="badge-item"><i class="fa-solid fa-truck-fast"></i> Fast Delivery</div>
+                    <div class="badge-item"><i class="fa-solid fa-shield-halved"></i> Secure Payment</div>
+                    <div class="badge-item"><i class="fa-solid fa-award"></i> Best Quality</div>
+                    <div class="badge-item"><i class="fa-solid fa-heart"></i> Customer Favorite</div>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1596461404969-9ae70f2830c1?auto=format&fit=crop&w=800&q=80"
+                    alt="Happy kids playing with colorful toys">
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="categories-section" id="categories">
+        <div class="container">
+            <h2 class="section-title">Explore Top Categories</h2>
+            <div class="categories-grid">
+                <div class="category-card" data-category="stuffed">
+                    <div class="cat-icon"><i class="fa-solid fa-teddy-bear"></i></div>
+                    <h3>Stuffed Toys</h3>
+                </div>
+                <div class="category-card" data-category="cars">
+                    <div class="cat-icon"><i class="fa-solid fa-car-side"></i></div>
+                    <h3>Cars & Vehicles</h3>
+                </div>
+                <div class="category-card" data-category="puzzles">
+                    <div class="cat-icon"><i class="fa-solid fa-puzzle-piece"></i></div>
+                    <h3>Puzzles</h3>
+                </div>
+                <div class="category-card" data-category="robots">
+                    <div class="cat-icon"><i class="fa-solid fa-robot"></i></div>
+                    <h3>Robots</h3>
+                </div>
+                <div class="category-card" data-category="building">
+                    <div class="cat-icon"><i class="fa-solid fa-cubes"></i></div>
+                    <h3>Building Toys</h3>
+                </div>
+                <div class="category-card" data-category="arts">
+                    <div class="cat-icon"><i class="fa-solid fa-palette"></i></div>
+                    <h3>Arts & Crafts</h3>
+                </div>
+                <div class="category-card" data-category="pretend">
+                    <div class="cat-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+                    <h3>Pretend Play</h3>
+                </div>
+                <div class="category-card" data-category="electronic">
+                    <div class="cat-icon"><i class="fa-solid fa-gamepad"></i></div>
+                    <h3>Electronic Toys</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Best Sellers Section -->
+    <section class="products-section" id="best-sellers">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">🔥 Best Sellers</h2>
+                <div class="filter-sort-controls">
+                    <select id="sort-select" class="form-select">
+                        <option value="featured">Featured</option>
+                        <option value="newest">Newest</option>
+                        <option value="low-high">Price: Low to High</option>
+                        <option value="high-low">Price: High to Low</option>
+                        <option value="rating">Best Rated</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Product Grid -->
+            <div class="product-grid" id="product-grid">
+                <!-- Populated dynamically via JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Special Promotion Section -->
+    <section class="promo-banner">
+        <div class="container promo-container">
+            <div class="promo-text">
+                <span class="tag">Limited Time Offer</span>
+                <h2>🎉 BIG TOY SALE — UP TO 50% OFF!</h2>
+                <p>Make playtime more exciting with our special limited-time offers across all favorite categories.</p>
+                <div class="countdown" id="countdown">
+                    <div class="time-box"><span id="days">02</span><small>Days</small></div>
+                    <div class="time-box"><span id="hours">14</span><small>Hours</small></div>
+                    <div class="time-box"><span id="mins">35</span><small>Mins</small></div>
+                    <div class="time-box"><span id="secs">50</span><small>Secs</small></div>
+                </div>
+                <a href="#shop" class="btn btn-primary">Shop the Sale</a>
+            </div>
+            <div class="promo-image">
+                <img src="https://images.unsplash.com/photo-1513151233558-d860c5398176?auto=format&fit=crop&w=700&q=80"
+                    alt="Special Sale Toys">
+            </div>
+        </div>
+    </section>
+
+    <!-- New Arrivals Section -->
+    <section class="products-section" id="new-arrivals">
+        <div class="container">
+            <h2 class="section-title">✨ New Arrivals</h2>
+            <div class="product-grid" id="new-product-grid">
+                <!-- Populated dynamically via JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Customer Reviews Section -->
+    <section class="reviews-section">
+        <div class="container">
+            <h2 class="section-title">What Parents Say ❤️</h2>
+            <div class="reviews-grid">
+                <div class="review-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p>"My kids absolutely love these toys! The quality is amazing and they keep them engaged for
+                        hours."</p>
+                    <h4>— Sarah J.</h4>
+                </div>
+                <div class="review-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p>"Fast delivery and excellent packaging. The magic building blocks exceeded my expectations
+                        completely."</p>
+                    <h4>— Michael T.</h4>
+                </div>
+                <div class="review-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p>"The perfect place to find birthday gifts. Friendly support and safe non-toxic materials for
+                        toddlers."</p>
+                    <h4>— Elena R.</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter-section">
+        <div class="container newsletter-box">
+            <h2>Get 10% Off Your First Order!</h2>
+            <p>Subscribe to receive new toy releases, special offers, and exclusive discounts straight to your inbox.
+            </p>
+            <form class="newsletter-form" id="newsletter-form">
+                <input type="email" placeholder="Enter your email address..." required>
+                <button type="submit" class="btn btn-primary">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <a href="#" class="logo">TOYLAND<span>.</span></a>
+                <p class="slogan">Play More. Smile More.</p>
+                <p class="footer-desc">Bringing joy, learning, and unforgettable childhood memories through safe,
+                    premium toys worldwide.</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#shop">Shop All</a></li>
+                    <li><a href="#categories">Categories</a></li>
+                    <li><a href="#best-sellers">Best Sellers</a></li>
+                    <li><a href="#new-arrivals">New Arrivals</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Customer Service</h3>
+                <ul>
+                    <li><a href="#">Shipping & Delivery</a></li>
+                    <li><a href="#">Returns & Refunds</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms & Conditions</a></li>
+                    <li><a href="#">FAQ & Support</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Contact Info</h3>
+                <p><i class="fa-solid fa-location-dot"></i> 123 Playful Lane, Toy City, TC 90210</p>
+                <p><i class="fa-solid fa-phone"></i> +1 (800) 555-TOYS</p>
+                <p><i class="fa-solid fa-envelope"></i> support@toylandstore.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 TOYLAND. All Rights Reserved. Designed with care for kids and parents.</p>
+        </div>
+    </footer>
+
+    <!-- Slide-out Cart Drawer -->
+    <div class="cart-drawer" id="cart-drawer">
+        <div class="cart-header">
+            <h3>Your Shopping Cart (<span id="cart-item-count">0</span>)</h3>
+            <button id="close-cart"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <div class="cart-body" id="cart-items-container">
+            <!-- Cart Items injected here -->
+        </div>
+        <div class="cart-footer" id="cart-footer-section">
+            <div class="cart-summary">
+                <div class="summary-row"><span>Subtotal:</span> <span id="cart-subtotal">$0.00</span></div>
+                <div class="summary-row"><span>Shipping:</span> <span id="cart-shipping">$5.00</span></div>
+                <div class="summary-row total"><span>Total:</span> <span id="cart-total">$5.00</span></div>
+            </div>
+            <button class="btn btn-primary btn-block" id="checkout-btn">Proceed to Checkout</button>
+        </div>
+    </div>
+
+    <!-- Product Details Modal -->
+    <div class="modal" id="product-modal">
+        <div class="modal-content">
+            <button class="close-modal" id="close-modal"><i class="fa-solid fa-xmark"></i></button>
+            <div class="modal-body" id="modal-product-details">
+                <!-- Filled via JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Checkout Modal -->
+    <div class="modal" id="checkout-modal">
+        <div class="modal-content checkout-content">
+            <button class="close-modal" id="close-checkout-modal"><i class="fa-solid fa-xmark"></i></button>
+            <h2>Secure Checkout</h2>
+            <form id="checkout-form">
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label>Full Name</label>
+                        <input type="text" required placeholder="John Doe">
+                    </div>
+                    <div class="form-group">
+                        <label>Email Address</label>
+                        <input type="email" required placeholder="john@example.com">
+                    </div>
+                    <div class="form-group">
+                        <label>Phone Number</label>
+                        <input type="text" required placeholder="+1 234 567 890">
+                    </div>
+                    <div class="form-group">
+                        <label>Shipping Address</label>
+                        <input type="text" required placeholder="123 Main St">
+                    </div>
+                    <div class="form-group">
+                        <label>City</label>
+                        <input type="text" required placeholder="Toy City">
+                    </div>
+                    <div class="form-group">
+                        <label>Country</label>
+                        <input type="text" required placeholder="United States">
+                    </div>
+                </div>
+                <div class="payment-method-box">
+                    <label><input type="radio" name="payment" checked> Credit / Debit Card</label>
+                    <label><input type="radio" name="payment"> PayPal</label>
+                    <label><input type="radio" name="payment"> Cash on Delivery</label>
+                </div>
+                <button type="submit" class="btn btn-primary btn-block">Place Order Now</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Script File -->
+    <script src="script.js"></script>
+</body>
+
+</html>
