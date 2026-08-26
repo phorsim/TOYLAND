@@ -477,7 +477,7 @@ button {
 /* Features Section */
 .features-section {
     padding: 30px 0;
-    border-y: 1px solid var(--border-color);
+    border: 1px solid var(--border-color);
     background: var(--bg-surface);
 }
 
